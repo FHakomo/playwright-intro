@@ -20,7 +20,7 @@ test('Drop down check test for option1', async ({ page }) => {
     await dropdown.click();
     dropdown.selectOption('1');
     await expect(dropdown).toHaveValue('1');
-    const selectedOption = dropdown.locator('option:selected');
+    const selectedOption = dropdown.locator('option:checked');
     await expect(selectedOption).toHaveText('Option 1');
 
 });
